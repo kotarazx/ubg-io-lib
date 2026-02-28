@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "title": "Escape Road",
+    "description": "Escape Road is a thrilling car chase. Your mission is to drive, avoid, or smash into obstacles to escape the relentless pursuit of the police.",
+    "iframeSrc": "https://script.google.com/macros/s/AKfycbysthcpOaHyHr6prqTqmfwkua02SpwIGDJGnZIqnMcy-OuCLkJ8WI-stwU6NhVnjoiz-Q/exec",
+    "thumbnail": "https://i.ibb.co/5XVh1vzW/image.png"
+  },
+  {
+    "id": "2",
+    "title": "Escape Road 2",
+    "description": "A newer version of Escape Road. Your mission is to drive, avoid, or smash into obstacles to escape the relentless pursuit of the police.",
+    "iframeSrc": "https://azgames.io/escape-road-2.embed",
+    "thumbnail": "https://escaperoad2.io/data/image/options/escape-road-2-banner.png"
+  },
+  {
+    "id": "3",
+    "title": "Drift Boss",
+    "description": "Simple yet addictive car experience. All you do is hold and release space.",
+    "iframeSrc": "https://drift-boss.its-ubg-io.workers.dev/",
+    "thumbnail": "https://www.marketjs.com/item/drift-boss/drift-boss.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Flappy Bird",
+    "description": "Navigate the bird through the pipes. A well-known classic.",
+    "iframeSrc": "https://flappybird.io/",
+    "thumbnail": "https://cdn.neowin.com/news/images/uploaded/2025/04/1746001654_flappy_bird_android_epic_games_store_full.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Basket Random",
+    "description": "A physics-based basketball experience.",
+    "iframeSrc": "https://basket-random.its-ubg-io.workers.dev/",
+    "thumbnail": "https://imgs.crazygames.com/basket-random_16x9/20240617090207/basket-random_16x9-cover?metadata=none&quality=100&width=1200&height=630&fit=crop"
+  },
+  {
+    "id": "6",
+    "title": "Pac-Man",
+    "description": "Eat the dots and avoid the ghosts in this arcade classic.",
+    "iframeSrc": "https://freepacman.org/",
+    "thumbnail": "https://www.customcontrollers.com/cdn/shop/articles/Untitled_-_2025-04-30T111838.925_f657f1cf-c1a6-40c0-b5ea-2503357193b2.png?v=1747385518&width=1000"
+  },
+  {
+    "id": "7",
+    "title": "Minecraft 1.8",
+    "description": "Play the 1.8 version of minecraft!",
+    "iframeSrc": "https://minecraft-18.its-ubg-io.workers.dev/",
+    "thumbnail": "https://cdn.mos.cms.futurecdn.net/aa7c8a51de5741f2ec2c4b99042563b6.jpg"
+  },
+  {
+    "id": "8",
+    "title": "1v1.LOL",
+    "description": "Battle opponents in real-time in this action-packed Fortnite ripoff.",
+    "iframeSrc": "https://1v1-lol.its-ubg-io.workers.dev/",
+    "thumbnail": "https://hotgames.io/data/image/game/1v1lol_800x484_optimized.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Basketball Legends",
+    "description": "Basketball",
+    "iframeSrc": "https://basketballlegends.pro/game/basketball-legends/",
+    "thumbnail": "https://imgs.crazygames.com/basketball-legends-2020_16x9/20231122050621/basketball-legends-2020_16x9-cover?metadata=none&quality=100&width=1200&height=630&fit=crop"
+  },
+  {
+    "id": "10",
+    "title": "OvO",
+    "description": "Well known fast-paced platformer.",
+    "iframeSrc": "https://ovo.its-ubg-io.workers.dev/",
+    "thumbnail": "https://www.coolmathgames.com/sites/default/files/OvO_OG-logo.jpg"
+  },
+  {
+    "id": "11",
+    "title": "Basket Bros",
+    "description": "Basketball",
+    "iframeSrc": "https://basketbros.its-ubg-io.workers.dev/",
+    "thumbnail": "https://kevin.games/assets/images/new/basketbros-io.jpg"
+  },
+  {
+    "id": "12",
+    "title": "Friday Night Funkin",
+    "description": "Well known rythm",
+    "iframeSrc": "https://fnf.its-ubg-io.workers.dev/",
+    "thumbnail": "https://images.genius.com/7174ab5a040da5fc99e759f8a2887158.1000x1000x1.png"
+  }
+]
