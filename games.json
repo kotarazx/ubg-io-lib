@@ -2,7 +2,7 @@
   {
     "id": "1",
     "title": "Escape Road",
-    "description": "Escape Road is a thrilling car chase. Your mission is to drive, avoid, or smash into obstacles to escape the relentless pursuit of the police.",
+    "description": "Escape Road is a thrilling car chase experience. Your mission is to drive, avoid, or smash into obstacles to escape the relentless pursuit of the police.",
     "iframeSrc": "https://script.google.com/macros/s/AKfycbysthcpOaHyHr6prqTqmfwkua02SpwIGDJGnZIqnMcy-OuCLkJ8WI-stwU6NhVnjoiz-Q/exec",
     "thumbnail": "https://i.ibb.co/5XVh1vzW/image.png"
   },
@@ -79,7 +79,7 @@
   {
     "id": "12",
     "title": "Friday Night Funkin",
-    "description": "Well known rythm",
+    "description": "Well known rythm experience",
     "iframeSrc": "https://fnf.its-ubg-io.workers.dev/",
     "thumbnail": "https://images.genius.com/7174ab5a040da5fc99e759f8a2887158.1000x1000x1.png"
   }
